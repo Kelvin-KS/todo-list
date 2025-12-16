@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic To-Do List</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>📋 Projects</h2>
+                <button id="add-project-btn" class="btn-icon">+</button>
+            </div>
+            <div id="projects-list" class="projects-list"></div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1>To-Do List</h1>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search todos...">
+                </div>
+            </header>
+
+            <!-- Stats -->
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-label">Total</span>
+                    <span class="stat-value" id="stat-total">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Active</span>
+                    <span class="stat-value" id="stat-active">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Completed</span>
+                    <span class="stat-value" id="stat-completed">0</span>
+                </div>
+            </div>
+
+            <!-- Add Todo Form -->
+            <form id="add-todo-form" class="add-todo-form">
+                <input 
+                    type="text" 
+                    id="todo-title" 
+                    placeholder="What needs to be done?" 
+                    required
+                    class="input-field"
+                />
+                <input 
+                    type="text" 
+                    id="todo-desc" 
+                    placeholder="Description (optional)" 
+                    class="input-field"
+                />
+                <input 
+                    type="date" 
+                    id="todo-date" 
+                    class="input-field"
+                />
+                <select id="todo-priority" class="input-field">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+                <button type="submit" class="btn-primary">Add Todo</button>
+            </form>
+
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+                <button class="filter-btn" data-filter="overdue">Overdue</button>
+            </div>
+
+            <!-- Todos List -->
+            <div id="todos-list" class="todos-list"></div>
+        </main>
+    </div>
+
+
+</body>
+<footer>© 2025 Kelvin. All rights reserved.</footer>
+</html>

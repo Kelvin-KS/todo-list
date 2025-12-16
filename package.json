@@ -1,0 +1,24 @@
+{
+  "name": "todo-list",
+  "version": "1.0.0",
+  "description": "Dynamic To-Do List App",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "webpack serve --config webpack.dev.cjs --open",
+    "build": "webpack --config webpack.prod.cjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.5.0",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.104.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2",
+    "webpack-merge": "^5.8.0"
+  }
+}
